@@ -1,0 +1,22 @@
+# Unreal Engine generated / local files
+**/Binaries/
+**/Intermediate/
+**/Saved/
+**/DerivedDataCache/
+**/.vs/
+**/.idea/
+**/*.obj
+**/*.pdb
+**/*.rsp
+**/*.sarif
+**/*.suo
+**/*.old
+**/*.log
+**/*.exp
+**/*.lib
+**/*.res
+
+# OS / editor noise
+Thumbs.db
+Desktop.ini
+.DS_Store
